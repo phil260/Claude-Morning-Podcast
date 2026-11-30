@@ -12,6 +12,15 @@
     <itunes:category text="Business"/>
     <image><url>https://phil260.github.io/Claude-Morning-Podcast/cover.png</url><title>Morning Gas &amp; Energy Brief</title><link>https://phil260.github.io/Claude-Morning-Podcast/</link></image>
     <item>
+      <title>Mon Nov 30 — Risk-on week opens; OPEC+ punts 2027 quotas</title>
+      <description>S&amp;P&#x27;s best week since April meets a near-certain Dec Fed hike; OPEC+ defers 2027 targets; gas slips to $3.43 on mild maps; Calgary budget week two.</description>
+      <enclosure url="https://phil260.github.io/Claude-Morning-Podcast/episodes/brief-2026-11-30.mp3" length="7567980" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-2026-11-30.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 -0600</pubDate>
+      <itunes:duration>12:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Fri Nov 27 — January holds $3.62 after first storage draw</title>
       <description>Deep gas: first draw of −24 Bcf, record LNG feedgas, warm CPC maps; Brent tops $96 before Sunday&#x27;s OPEC+; Lukoil International sold to US-led group.</description>
       <enclosure url="https://phil260.github.io/Claude-Morning-Podcast/episodes/brief-2026-11-27.mp3" length="6946004" type="audio/mpeg"/>
@@ -126,15 +135,6 @@
       <guid isPermaLink="false">brief-2026-11-11.mp3</guid>
       <pubDate>Wed, 11 Nov 2026 06:00:00 -0600</pubDate>
       <itunes:duration>11:46</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Tue Nov 10 — Best S&amp;P day since April; gas up seven percent</title>
-      <description>Stocks soar as oil crashes on Iran de-escalation hopes; Dec Henry Hub +7% near $3.21; CPI today with a December hike priced; Abu Dhabi Russia-Ukraine talks open.</description>
-      <enclosure url="https://phil260.github.io/Claude-Morning-Podcast/episodes/brief-2026-11-10.mp3" length="7090723" type="audio/mpeg"/>
-      <guid isPermaLink="false">brief-2026-11-10.mp3</guid>
-      <pubDate>Tue, 10 Nov 2026 06:00:00 -0600</pubDate>
-      <itunes:duration>11:49</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
