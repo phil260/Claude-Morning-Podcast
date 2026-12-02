@@ -12,6 +12,15 @@
     <itunes:category text="Business"/>
     <image><url>https://phil260.github.io/Claude-Morning-Podcast/cover.png</url><title>Morning Gas &amp; Energy Brief</title><link>https://phil260.github.io/Claude-Morning-Podcast/</link></image>
     <item>
+      <title>Wed Dec 2 — Oil shock becomes a rates story</title>
+      <description>WTI +4.8% on Hormuz/Houthi attacks; 10y through 5%; Fed+BoC hikes Dec 9 near-certain; Jan gas +5% to 3.55 on cold + record LNG; Calgary budget amendment week; fog on the commute.</description>
+      <enclosure url="https://phil260.github.io/Claude-Morning-Podcast/episodes/brief-2026-12-02.mp3" length="7535588" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-2026-12-02.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 -0600</pubDate>
+      <itunes:duration>12:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Tue Dec 1 — AI trade rebounds into jobs week</title>
       <description>Nasdaq +1.45% as chips and cybersecurity rally; Jan gas sags to ~$3.43 on a mild December; OPEC+ punts 2027 to June; Russia hits Kyiv in daytime; Fed &amp; BoC both decide Dec 9.</description>
       <enclosure url="https://phil260.github.io/Claude-Morning-Podcast/episodes/brief-2026-12-01.mp3" length="7482037" type="audio/mpeg"/>
@@ -126,15 +135,6 @@
       <guid isPermaLink="false">brief-2026-11-13.mp3</guid>
       <pubDate>Fri, 13 Nov 2026 06:00:00 -0600</pubDate>
       <itunes:duration>12:05</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Thu Nov 12 — Henry Hub highest close since February</title>
-      <description>Dec HH settles $3.353 (+2%, ~12% on the week) on short covering and cold; EIA storage Friday; LNG Canada two-train maintenance; CPC warm flip is the risk.</description>
-      <enclosure url="https://phil260.github.io/Claude-Morning-Podcast/episodes/brief-2026-11-12.mp3" length="6954102" type="audio/mpeg"/>
-      <guid isPermaLink="false">brief-2026-11-12.mp3</guid>
-      <pubDate>Thu, 12 Nov 2026 06:00:00 -0600</pubDate>
-      <itunes:duration>11:35</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
