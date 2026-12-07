@@ -12,6 +12,15 @@
     <itunes:category text="Business"/>
     <image><url>https://phil260.github.io/Claude-Morning-Podcast/cover.png</url><title>Morning Gas &amp; Energy Brief</title><link>https://phil260.github.io/Claude-Morning-Podcast/</link></image>
     <item>
+      <title>Mon Dec 7 — Gas fades on mild maps; Targa buys Kinetik</title>
+      <description>Jan HH ~3.58 after Friday fade; storage surplus +96 Bcf; record LNG ~21; Targa-Kinetik $13.3B; Fed+BoC Wednesday after -6k payrolls shock; Calgary mild til Friday snow</description>
+      <enclosure url="https://phil260.github.io/Claude-Morning-Podcast/episodes/brief-2026-12-07.mp3" length="7470021" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-2026-12-07.mp3</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:00 -0600</pubDate>
+      <itunes:duration>12:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Fri Dec 4 — Jobs day into Fed + BoC hike week; oil&#x27;s Hormuz premium</title>
       <description>Payrolls referee a rare Fed/BoC double-hike week; Brent ~$95 on Strait attacks; Jan gas pinned near $3.50 by record LNG vs a stubborn storage surplus; Calgary budget deadline day.</description>
       <enclosure url="https://phil260.github.io/Claude-Morning-Podcast/episodes/brief-2026-12-04.mp3" length="7109008" type="audio/mpeg"/>
@@ -126,15 +135,6 @@
       <guid isPermaLink="false">brief-2026-11-18.mp3</guid>
       <pubDate>Wed, 18 Nov 2026 06:00:00 -0600</pubDate>
       <itunes:duration>12:15</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Tue Nov 17 — Nvidia tonight as tech slide deepens</title>
-      <description>Tech selloff round three ahead of Nvidia&#x27;s post-Huang print; Dec Henry Hub settles 3.12; CNQ buys Advantage for C$2.53B; Crimea Bridge span down; Calgary snowfall warning.</description>
-      <enclosure url="https://phil260.github.io/Claude-Morning-Podcast/episodes/brief-2026-11-17.mp3" length="7289253" type="audio/mpeg"/>
-      <guid isPermaLink="false">brief-2026-11-17.mp3</guid>
-      <pubDate>Tue, 17 Nov 2026 06:00:00 -0600</pubDate>
-      <itunes:duration>12:08</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
