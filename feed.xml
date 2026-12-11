@@ -12,6 +12,15 @@
     <itunes:category text="Business"/>
     <image><url>https://phil260.github.io/Claude-Morning-Podcast/cover.png</url><title>Morning Gas &amp; Energy Brief</title><link>https://phil260.github.io/Claude-Morning-Podcast/</link></image>
     <item>
+      <title>Fri Dec 11 — Stocks sink on sticky CPI; gas squeezes 7%</title>
+      <description>S&amp;P -2.9% as Nov CPI sticks at 3.7% a day after the Fed&#x27;s hike; Jan gas +6.9% to a 10-month high through a bearish -23 Bcf print; Ukraine peace framework offers phased sanctions relief.</description>
+      <enclosure url="https://phil260.github.io/Claude-Morning-Podcast/episodes/brief-2026-12-11.mp3" length="7171702" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-2026-12-11.mp3</guid>
+      <pubDate>Fri, 11 Dec 2026 06:00:00 -0600</pubDate>
+      <itunes:duration>11:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Thu Dec 10 — Storage set to flip to surplus on EIA day</title>
       <description>EIA day: ~30 Bcf draw vs 96 5-yr would flip stocks to a y/y surplus; Jan gas consolidates under 3.60; Fed to 4.25% and BoC to 2.75%; feedgas record pace; Calgary +10 chinook.</description>
       <enclosure url="https://phil260.github.io/Claude-Morning-Podcast/episodes/brief-2026-12-10.mp3" length="6901074" type="audio/mpeg"/>
@@ -126,15 +135,6 @@
       <guid isPermaLink="false">brief-2026-11-24.mp3</guid>
       <pubDate>Tue, 24 Nov 2026 06:00:00 -0600</pubDate>
       <itunes:duration>12:00</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Mon Nov 23 — Dec gas drops 4% into Wednesday expiry-storage double</title>
-      <description>December HH slides ~4% overnight to ~$3.28 after a third straight weekly gain; Wednesday brings Dec expiry plus an early EIA print with the season&#x27;s first withdrawal in play; FERC clears Sabine Pass expansion; TotalEnergies buys deeper into Anadarko gas.</description>
-      <enclosure url="https://phil260.github.io/Claude-Morning-Podcast/episodes/brief-2026-11-23.mp3" length="7587310" type="audio/mpeg"/>
-      <guid isPermaLink="false">brief-2026-11-23.mp3</guid>
-      <pubDate>Mon, 23 Nov 2026 06:00:00 -0600</pubDate>
-      <itunes:duration>12:38</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
