@@ -12,6 +12,15 @@
     <itunes:category text="Business"/>
     <image><url>https://phil260.github.io/Claude-Morning-Podcast/cover.png</url><title>Morning Gas &amp; Energy Brief</title><link>https://phil260.github.io/Claude-Morning-Podcast/</link></image>
     <item>
+      <title>Thu Dec 17 — EIA day: small draw, swelling surplus</title>
+      <description>NGI expects a −40 Bcf draw vs −105 5-yr avg (surplus toward +235); Jan gas holds low-.90s; feedgas record 20.9 Bcf/d; NGTL still injecting; Calgary snow Sunday, cold follows.</description>
+      <enclosure url="https://phil260.github.io/Claude-Morning-Podcast/episodes/brief-2026-12-17.mp3" length="7662543" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-2026-12-17.mp3</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 -0600</pubDate>
+      <itunes:duration>12:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Wed Dec 16 — Correction deepens: S&amp;P lowest since April; futures bounce</title>
       <description>S&amp;P −1.3% to lowest close since April on hot PPI; gas rebounds to ~$3.91; Russia formalizes three truce windows incl. Christmas; AESO cuts data-centre threshold 75→20 MW.</description>
       <enclosure url="https://phil260.github.io/Claude-Morning-Podcast/episodes/brief-2026-12-16.mp3" length="7401580" type="audio/mpeg"/>
@@ -126,15 +135,6 @@
       <guid isPermaLink="false">brief-2026-11-30.mp3</guid>
       <pubDate>Mon, 30 Nov 2026 06:00:00 -0600</pubDate>
       <itunes:duration>12:36</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Fri Nov 27 — January holds $3.62 after first storage draw</title>
-      <description>Deep gas: first draw of −24 Bcf, record LNG feedgas, warm CPC maps; Brent tops $96 before Sunday&#x27;s OPEC+; Lukoil International sold to US-led group.</description>
-      <enclosure url="https://phil260.github.io/Claude-Morning-Podcast/episodes/brief-2026-11-27.mp3" length="6946004" type="audio/mpeg"/>
-      <guid isPermaLink="false">brief-2026-11-27.mp3</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 -0600</pubDate>
-      <itunes:duration>11:34</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
