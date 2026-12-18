@@ -12,6 +12,15 @@
     <itunes:category text="Business"/>
     <image><url>https://phil260.github.io/Claude-Morning-Podcast/cover.png</url><title>Morning Gas &amp; Energy Brief</title><link>https://phil260.github.io/Claude-Morning-Podcast/</link></image>
     <item>
+      <title>Fri Dec 18 — Chips rip, Micron fades, gas breaks</title>
+      <description>S&amp;P +3.2% on chip surge; Micron&#x27;s record quarter falls 6% after hours into quad witching; gas -7% on half-normal 55 Bcf draw; Iran strikes eight tankers.</description>
+      <enclosure url="https://phil260.github.io/Claude-Morning-Podcast/episodes/brief-2026-12-18.mp3" length="7541335" type="audio/mpeg"/>
+      <guid isPermaLink="false">brief-2026-12-18.mp3</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 -0600</pubDate>
+      <itunes:duration>12:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Thu Dec 17 — EIA day: small draw, swelling surplus</title>
       <description>NGI expects a -40 Bcf draw vs -105 5-yr avg (surplus toward +235); Jan gas holds the low-3.90s; feedgas record 20.9 Bcf/d; NGTL still injecting; Calgary snow Sunday, cold follows.</description>
       <enclosure url="https://phil260.github.io/Claude-Morning-Podcast/episodes/brief-2026-12-17.mp3" length="7662543" type="audio/mpeg"/>
@@ -126,15 +135,6 @@
       <guid isPermaLink="false">brief-2026-12-01.mp3</guid>
       <pubDate>Tue, 01 Dec 2026 06:00:00 -0600</pubDate>
       <itunes:duration>12:28</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Mon Nov 30 — Risk-on week opens; OPEC+ punts 2027 quotas</title>
-      <description>S&amp;P&#x27;s best week since April meets a near-certain Dec Fed hike; OPEC+ defers 2027 targets; gas slips to $3.43 on mild maps; Calgary budget week two.</description>
-      <enclosure url="https://phil260.github.io/Claude-Morning-Podcast/episodes/brief-2026-11-30.mp3" length="7567980" type="audio/mpeg"/>
-      <guid isPermaLink="false">brief-2026-11-30.mp3</guid>
-      <pubDate>Mon, 30 Nov 2026 06:00:00 -0600</pubDate>
-      <itunes:duration>12:36</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
